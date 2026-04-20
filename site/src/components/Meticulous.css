@@ -1,0 +1,60 @@
+.meticulous {
+  position: relative;
+  color: var(--cream);
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(6rem, 12vw, 11rem);
+}
+
+.meticulous__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.meticulous__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.08);
+}
+
+.meticulous__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(138, 58, 36, 0.6), rgba(26, 22, 19, 0.78)),
+    radial-gradient(50% 50% at 30% 50%, rgba(201, 122, 74, 0.2), transparent 70%);
+}
+
+.meticulous__inner {
+  max-width: 780px;
+  text-align: center;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.meticulous__title {
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  margin: 0.5rem 0 0.5rem 0;
+  line-height: 1.1;
+}
+
+.meticulous__body {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 1.4vw, 1.35rem);
+  line-height: 1.55;
+  color: rgba(249, 245, 236, 0.88);
+  max-width: 52ch;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.meticulous__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
